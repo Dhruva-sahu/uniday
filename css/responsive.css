@@ -1,16 +1,41 @@
 /* =========================================
    THE UNIVERSE IS ABOUT YOU
-   Responsive Design
+   COMPLETE RESPONSIVE DESIGN
 ========================================= */
 
-/* Tablets and smaller laptops */
+/* Global mobile safety */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =========================================
+   TABLETS AND SMALLER LAPTOPS
+========================================= */
+
 @media (max-width: 1024px) {
 
     .section-content {
         width: 90%;
+        max-width: 100%;
     }
 
     .slideshow-container {
+        width: 95%;
         height: 380px;
     }
 
@@ -19,24 +44,45 @@
     }
 }
 
-/* Tablets and large mobile screens */
+/* =========================================
+   TABLETS AND MOBILE
+========================================= */
+
 @media (max-width: 768px) {
 
+    .screen {
+        min-height: 100vh;
+        min-height: 100svh;
+        height: auto;
+        padding: 65px 10px 30px;
+        overflow-x: hidden;
+    }
+
     .section-content {
-        width: 92%;
+        width: 100%;
+        max-width: 550px;
         padding: 15px;
+        margin: auto;
     }
 
     .section-content h1 {
         font-size: 2.3rem;
+        line-height: 1.2;
     }
 
     .section-content h2 {
         font-size: 1.8rem;
+        line-height: 1.3;
     }
 
     .section-content p {
         font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    button {
+        max-width: 100%;
+        touch-action: manipulation;
     }
 
     .main-button {
@@ -44,23 +90,43 @@
         font-size: 0.9rem;
     }
 
+    /* Welcome */
+    .welcome-button-container {
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
     /* Cake */
     .cake-container {
-        transform: scale(0.9);
+        max-width: 100%;
+        transform: scale(0.85);
+        margin: 15px auto;
+    }
+
+    .birthday-cake-image {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Matching game */
+    .game-board {
+        width: min(100%, 420px);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 9px;
         margin: 20px auto;
     }
 
-    /* Game */
-    .game-board {
-        width: min(100%, 350px);
-        gap: 9px;
-    }
-
     .heart-card {
+        min-width: 0;
         font-size: 1.7rem;
+        aspect-ratio: 1 / 1;
     }
 
     .game-stats {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
         gap: 8px;
     }
 
@@ -69,79 +135,152 @@
         padding: 12px;
     }
 
-    /* Letter */
+    /* Envelope and letter */
     .envelope-container {
         width: 95%;
+        max-width: 450px;
     }
 
     .letter-content {
+        width: 100%;
+        max-width: 100%;
         padding: 22px;
+        overflow-wrap: break-word;
     }
 
     /* Galaxy */
+    #galaxyContainer,
     .galaxy-container {
-        width: 85vw;
-        height: 85vw;
+        width: min(90vw, 500px);
+        height: min(90vw, 500px);
+        max-width: 100%;
+        margin: 20px auto;
+    }
+
+    .galaxy-star {
+        font-size: 2rem;
+        width: 42px;
+        height: 42px;
+    }
+
+    /* Galaxy popup */
+    #starMessage {
+        padding: 15px;
+    }
+
+    #starMessageText {
+        max-width: 100%;
+        overflow-wrap: break-word;
     }
 
     /* Gift */
+    .gift-box-container {
+        max-width: 100%;
+    }
+
     .gift-box {
-        transform: scale(0.9);
+        transform: scale(0.85);
     }
 
     /* Slideshow */
     .slideshow-container {
         width: 95%;
+        max-width: 550px;
         height: 330px;
+        margin: 20px auto;
+    }
+
+    #currentPhoto {
+        max-width: 100%;
+        object-fit: contain;
     }
 
     .photo-caption {
-        font-size: 1.25rem;
+        font-size: 1.2rem;
+        overflow-wrap: break-word;
+    }
+
+    .slideshow-controls {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
     }
 
     /* Scrapbook */
     .scrapbook-container {
+        width: 95%;
+        max-width: 650px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 15px;
     }
 
+    .polaroid {
+        max-width: 100%;
+        min-width: 0;
+    }
+
     .polaroid img {
+        width: 100%;
         height: 160px;
+        object-fit: cover;
     }
 
     .polaroid p {
-        font-size: 1rem;
+        font-size: 0.95rem;
+        overflow-wrap: break-word;
     }
 
     /* Final letter */
     .final-letter {
+        width: 95%;
+        max-width: 550px;
         padding: 25px;
+        overflow-wrap: break-word;
     }
 
-    /* Music button */
+    /* YES / NO buttons */
+    .final-choice-buttons {
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Music */
     .music-toggle {
         top: 12px;
         right: 12px;
     }
+
 }
 
-/* Small mobile phones */
+/* =========================================
+   SMALL MOBILE PHONES
+========================================= */
+
 @media (max-width: 480px) {
 
     body {
         font-size: 14px;
     }
 
+    .screen {
+        padding: 60px 8px 25px;
+    }
+
     .section-content {
-        width: 95%;
+        width: 100%;
         padding: 10px;
     }
 
     .section-content h1 {
-        font-size: 1.9rem;
+        font-size: clamp(1.65rem, 7vw, 2rem);
     }
 
     .section-content h2 {
-        font-size: 1.5rem;
+        font-size: clamp(1.35rem, 6vw, 1.6rem);
     }
 
     .section-content p {
@@ -150,25 +289,33 @@
     }
 
     .main-button {
-        padding: 11px 22px;
-        font-size: 0.85rem;
+        padding: 11px 20px;
+        font-size: 0.82rem;
+    }
+
+    /* Welcome */
+    .welcome-button-container {
+        width: 100%;
+        gap: 12px;
     }
 
     /* Cake */
     .cake-container {
-        transform: scale(0.8);
-        margin: 10px auto;
+        transform: scale(0.75);
+        margin: 5px auto;
     }
 
     /* Game */
     .game-board {
-        width: 95%;
+        width: 100%;
+        max-width: 340px;
         gap: 7px;
     }
 
     .heart-card {
-        font-size: 1.4rem;
+        font-size: 1.35rem;
         border-radius: 12px;
+        min-width: 0;
     }
 
     .game-stats {
@@ -177,83 +324,151 @@
 
     .stat-box {
         min-width: 75px;
-        padding: 9px;
-        font-size: 0.8rem;
+        padding: 9px 6px;
+        font-size: 0.78rem;
     }
 
     /* Letter */
     .envelope {
-        height: 190px;
+        max-width: 100%;
+        height: 170px;
     }
 
     .letter-content {
-        padding: 18px;
-        font-size: 0.9rem;
+        padding: 16px;
+        font-size: 0.88rem;
     }
 
     /* Galaxy */
+    #galaxyContainer,
     .galaxy-container {
         width: 90vw;
         height: 90vw;
+        max-width: 360px;
+        max-height: 360px;
     }
 
     .galaxy-star {
+        font-size: 1.5rem;
+        width: 36px;
+        height: 36px;
+    }
+
+    #starMessage {
+        padding: 10px;
+    }
+
+    #starMessageText h3 {
         font-size: 1.4rem;
+    }
+
+    #starMessageText p {
+        font-size: 0.9rem;
     }
 
     /* Gift */
     .gift-box {
-        transform: scale(0.8);
+        transform: scale(0.72);
     }
 
     /* Slideshow */
     .slideshow-container {
+        width: 96%;
         height: 260px;
         border-radius: 15px;
     }
 
+    #currentPhoto {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
     .photo-caption {
-        padding: 18px 10px;
-        font-size: 1.1rem;
+        padding: 12px 8px;
+        font-size: 1rem;
+        line-height: 1.4;
     }
 
     .slideshow-controls {
-        gap: 10px;
-        flex-wrap: wrap;
+        gap: 8px;
     }
 
     /* Scrapbook */
     .scrapbook-container {
         grid-template-columns: 1fr;
-        width: 85%;
-        gap: 25px;
+        width: 90%;
+        max-width: 340px;
+        gap: 22px;
     }
 
     .polaroid img {
         height: 220px;
     }
 
+    .polaroid p {
+        font-size: 0.95rem;
+    }
+
     /* Final letter */
     .final-letter {
-        padding: 20px;
-        font-size: 0.9rem;
+        width: 96%;
+        padding: 18px;
+        font-size: 0.88rem;
+    }
+
+    /* Final buttons */
+    .final-choice-buttons {
+        min-height: 260px;
+        gap: 10px;
+    }
+
+    .final-no-wrapper {
+        max-width: calc(100% - 16px);
+    }
+
+    .final-no-wrapper.escaping {
+        max-width: calc(100% - 16px);
+    }
+
+    .final-no-cloud {
+        max-width: 175px;
+        white-space: normal;
+        text-align: center;
+        font-size: 0.7rem;
+        padding: 9px 12px;
     }
 
     /* Ending */
     .ending-title {
-        font-size: 3rem;
+        font-size: clamp(2.3rem, 11vw, 3rem);
     }
 
     .ending-message {
-        font-size: 1.15rem;
+        font-size: 1rem;
     }
+
+    /* Music */
+    .music-toggle {
+        top: 8px;
+        right: 8px;
+        transform: scale(0.9);
+    }
+
 }
 
-/* Very small phones */
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
 @media (max-width: 350px) {
 
     .section-content h1 {
-        font-size: 1.65rem;
+        font-size: 1.55rem;
+    }
+
+    .section-content h2 {
+        font-size: 1.3rem;
     }
 
     .game-board {
@@ -261,7 +476,7 @@
     }
 
     .heart-card {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
     }
 
     .slideshow-container {
@@ -269,12 +484,27 @@
     }
 
     .ending-title {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
+
+    .stat-box {
+        min-width: 68px;
+        padding: 7px 4px;
+    }
+
 }
 
-/* Landscape mobile screens */
+/* =========================================
+   LANDSCAPE MOBILE SCREENS
+========================================= */
+
 @media (max-height: 500px) and (orientation: landscape) {
+
+    .screen {
+        min-height: 100vh;
+        height: auto;
+        padding: 45px 12px 20px;
+    }
 
     .section-content {
         padding: 10px;
@@ -285,7 +515,36 @@
     }
 
     .cake-container {
-        transform: scale(0.7);
-        margin: 5px auto;
+        transform: scale(0.65);
+        margin: 0 auto;
     }
+
+    .game-board {
+        max-width: 350px;
+    }
+
+}
+/* =========================================
+   MOBILE WELCOME SCREEN CONTENT FIX
+========================================= */
+
+@media (max-width: 768px) {
+
+    .welcome-screen {
+        min-height: 100vh;
+        height: auto;
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        align-items: flex-start;
+
+        padding: 100px 18px 50px;
+    }
+
+    .welcome-content {
+        width: 100%;
+        max-width: 750px;
+        margin: auto;
+    }
+
 }
