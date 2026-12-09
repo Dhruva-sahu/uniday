@@ -581,3 +581,35 @@ img {
     }
 
 }
+
+/* =====================================
+   FORCE WELCOME SCREEN TO CENTER
+===================================== */
+
+@media (max-width: 768px) {
+
+    .welcome-screen.active {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .welcome-content {
+        position: relative;
+        left: auto;
+        right: auto;
+        transform: none;
+
+        width: 100%;
+        max-width: 750px;
+        margin: 0 auto;
+
+        text-align: center;
+    }
+
+    .welcome-content * {
+        text-align: center;
+    }
+
+}
