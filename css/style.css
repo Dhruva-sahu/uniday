@@ -269,32 +269,22 @@ outline-offset: 4px;
 8. WELCOME SCREEN
 ========================================= */
 
+/* Welcome screen content positioning */
 .welcome-screen {
-background:
-radial-gradient(
-circle at 20% 20%,
-#ffe1ec,
-transparent 45%
-),
-radial-gradient(
-circle at 80% 80%,
-#e5d8ff,
-transparent 45%
-),
-linear-gradient(
-135deg,
-#fff5f8,
-#f5edff
-);
+    flex-direction: column;
 }
 
 .welcome-content {
-max-width: 750px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 
-text-align: center;
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
 
-animation: fadeIn 1.5s ease;
-
+    text-align: center;
 }
 
 .welcome-decoration {
