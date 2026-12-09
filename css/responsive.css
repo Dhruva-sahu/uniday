@@ -524,117 +524,51 @@ img {
     }
 
 }
-/* =========================================
-   MOBILE WELCOME SCREEN CONTENT FIX
-========================================= */
-
-@media (max-width: 768px) {
-
-    .welcome-screen {
-        min-height: 100vh;
-        min-height: 100svh;
-        height: auto;
-        overflow-x: hidden;
-        overflow-y: auto;
-
-        align-items: flex-start;
-        justify-content: center;
-
-        padding: 100px 18px 50px;
-    }
-
-    .welcome-content {
-        width: 100%;
-        max-width: 750px;
-        min-width: 0;
-        margin: 0 auto;
-        padding: 0;
-
-        text-align: center;
-        box-sizing: border-box;
-    }
-
-    .welcome-decoration {
-        width: 100%;
-        letter-spacing: 6px;
-        text-align: center;
-    }
-
-    .welcome-content h1 {
-        width: 100%;
-        overflow-wrap: break-word;
-        text-align: center;
-    }
-
-    .welcome-message {
-        width: 100%;
-        max-width: 550px;
-        margin-left: auto;
-        margin-right: auto;
-        overflow-wrap: break-word;
-        text-align: center;
-    }
-
-    .welcome-button-container {
-        width: 100%;
-        justify-content: center;
-    }
-
-}
-
 /* =====================================
-   FORCE WELCOME SCREEN TO CENTER
+   WELCOME SCREEN - MOBILE CENTERING
 ===================================== */
 
-@media (max-width: 768px) {
-
-    .welcome-screen.active {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-    }
-
-    .welcome-content {
-        position: relative;
-        left: auto;
-        right: auto;
-        transform: none;
-
-        width: 100%;
-        max-width: 750px;
-        margin: 0 auto;
-
-        text-align: center;
-    }
-
-    .welcome-content * {
-        text-align: center;
-    }
-
-}
-
-/* FORCE WELCOME CONTENT TO THE CENTER */
-
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     #welcomeScreen {
-        display: flex !important;
-        justify-content: center !important;
-        align-items: center !important;
-        width: 100vw !important;
-        padding-left: 12px !important;
-        padding-right: 12px !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        min-height: 100svh;
+
+        padding: 80px 15px 35px;
+        overflow-x: hidden;
     }
 
     #welcomeScreen .welcome-content {
-        position: relative !important;
-        left: 50% !important;
-        width: calc(100vw - 24px) !important;
-        max-width: 750px !important;
-        margin: 0 !important;
-        transform: translateX(-50%) !important;
+        position: static !important;
+
+        width: 100% !important;
+        max-width: 550px !important;
+
+        margin: 0 auto !important;
+        padding: 0 !important;
+
+        left: auto !important;
+        right: auto !important;
+        transform: none !important;
+
         text-align: center !important;
+    }
+
+    #welcomeScreen .welcome-decoration,
+    #welcomeScreen .welcome-subtitle,
+    #welcomeScreen h1,
+    #welcomeScreen .welcome-message,
+    #welcomeScreen .welcome-button-container,
+    #welcomeScreen .welcome-footer {
+        width: 100%;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
     }
 
 }
