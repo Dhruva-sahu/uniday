@@ -1,0 +1,291 @@
+/* =========================================
+   THE UNIVERSE IS ABOUT YOU
+   Responsive Design
+========================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+    .section-content {
+        width: 90%;
+    }
+
+    .slideshow-container {
+        height: 380px;
+    }
+
+    .scrapbook-container {
+        width: 90%;
+    }
+}
+
+/* Tablets and large mobile screens */
+@media (max-width: 768px) {
+
+    .section-content {
+        width: 92%;
+        padding: 15px;
+    }
+
+    .section-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .section-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .section-content p {
+        font-size: 0.95rem;
+    }
+
+    .main-button {
+        padding: 12px 25px;
+        font-size: 0.9rem;
+    }
+
+    /* Cake */
+    .cake-container {
+        transform: scale(0.9);
+        margin: 20px auto;
+    }
+
+    /* Game */
+    .game-board {
+        width: min(100%, 350px);
+        gap: 9px;
+    }
+
+    .heart-card {
+        font-size: 1.7rem;
+    }
+
+    .game-stats {
+        gap: 8px;
+    }
+
+    .stat-box {
+        min-width: 85px;
+        padding: 12px;
+    }
+
+    /* Letter */
+    .envelope-container {
+        width: 95%;
+    }
+
+    .letter-content {
+        padding: 22px;
+    }
+
+    /* Galaxy */
+    .galaxy-container {
+        width: 85vw;
+        height: 85vw;
+    }
+
+    /* Gift */
+    .gift-box {
+        transform: scale(0.9);
+    }
+
+    /* Slideshow */
+    .slideshow-container {
+        width: 95%;
+        height: 330px;
+    }
+
+    .photo-caption {
+        font-size: 1.25rem;
+    }
+
+    /* Scrapbook */
+    .scrapbook-container {
+        gap: 15px;
+    }
+
+    .polaroid img {
+        height: 160px;
+    }
+
+    .polaroid p {
+        font-size: 1rem;
+    }
+
+    /* Final letter */
+    .final-letter {
+        padding: 25px;
+    }
+
+    /* Music button */
+    .music-toggle {
+        top: 12px;
+        right: 12px;
+    }
+}
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .section-content {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .section-content h1 {
+        font-size: 1.9rem;
+    }
+
+    .section-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-content p {
+        font-size: 0.88rem;
+        line-height: 1.7;
+    }
+
+    .main-button {
+        padding: 11px 22px;
+        font-size: 0.85rem;
+    }
+
+    /* Cake */
+    .cake-container {
+        transform: scale(0.8);
+        margin: 10px auto;
+    }
+
+    /* Game */
+    .game-board {
+        width: 95%;
+        gap: 7px;
+    }
+
+    .heart-card {
+        font-size: 1.4rem;
+        border-radius: 12px;
+    }
+
+    .game-stats {
+        gap: 6px;
+    }
+
+    .stat-box {
+        min-width: 75px;
+        padding: 9px;
+        font-size: 0.8rem;
+    }
+
+    /* Letter */
+    .envelope {
+        height: 190px;
+    }
+
+    .letter-content {
+        padding: 18px;
+        font-size: 0.9rem;
+    }
+
+    /* Galaxy */
+    .galaxy-container {
+        width: 90vw;
+        height: 90vw;
+    }
+
+    .galaxy-star {
+        font-size: 1.4rem;
+    }
+
+    /* Gift */
+    .gift-box {
+        transform: scale(0.8);
+    }
+
+    /* Slideshow */
+    .slideshow-container {
+        height: 260px;
+        border-radius: 15px;
+    }
+
+    .photo-caption {
+        padding: 18px 10px;
+        font-size: 1.1rem;
+    }
+
+    .slideshow-controls {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    /* Scrapbook */
+    .scrapbook-container {
+        grid-template-columns: 1fr;
+        width: 85%;
+        gap: 25px;
+    }
+
+    .polaroid img {
+        height: 220px;
+    }
+
+    /* Final letter */
+    .final-letter {
+        padding: 20px;
+        font-size: 0.9rem;
+    }
+
+    /* Ending */
+    .ending-title {
+        font-size: 3rem;
+    }
+
+    .ending-message {
+        font-size: 1.15rem;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 350px) {
+
+    .section-content h1 {
+        font-size: 1.65rem;
+    }
+
+    .game-board {
+        gap: 5px;
+    }
+
+    .heart-card {
+        font-size: 1.2rem;
+    }
+
+    .slideshow-container {
+        height: 220px;
+    }
+
+    .ending-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Landscape mobile screens */
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .section-content {
+        padding: 10px;
+    }
+
+    .slideshow-container {
+        height: 250px;
+    }
+
+    .cake-container {
+        transform: scale(0.7);
+        margin: 5px auto;
+    }
+}

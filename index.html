@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Universe Is About You ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-effects" id="backgroundEffects"></div>
+
+
+    <!-- Dreamy background music -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="assets/music/dreamy-instrumental.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Happy Birthday candle music -->
+<audio id="birthdayMusic" loop preload="auto">
+    <source src="assets/music/dreamy-happy-birthday.mp3" type="audio/mpeg">
+</audio>
+
+
+    <!-- Music Control -->
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music">
+        ♫
+    </button>
+
+
+    <!-- Progress Indicator -->
+    <div class="progress-container" id="progressContainer">
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <span id="progressText">A little adventure begins...</span>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 1. WELCOME SCREEN -->
+    <!-- ================================= -->
+
+    <section class="screen welcome-screen active" id="welcomeScreen">
+
+        <div class="welcome-content">
+
+            <div class="welcome-decoration">🦋 ✨ 🌸</div>
+
+            <p class="welcome-subtitle">
+                A little something made just for you
+            </p>
+
+            <h1>
+                Hey,
+                <span class="special-name">Birthday Girl</span>
+                !
+            </h1>
+
+            <p class="welcome-message">
+                Today is all about out you.
+
+                I've prepared a little universe
+                filled with surprises, memories
+                and wishes.
+
+                So, shall we begin?
+            </p>
+
+           <div class="welcome-button-container">
+
+    <button class="main-button" id="startButton">
+        LET'S GO 💗
+    </button>
+
+    <button class="no-thanks-button" id="noThanksButton">
+        NO THANKS 🙄
+    </button>
+
+    <div class="no-thanks-cloud" id="noThanksCloud">
+        ur still short! 😂☁️
+    </div>
+
+</div> 
+
+            <div class="welcome-footer">
+                Made with ♡ just for you
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 2. BIRTHDAY CAKE -->
+    <!-- ================================= -->
+
+    <section class="screen cake-screen" id="cakeScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">A special day deserves a special cake</p>
+
+            <h2>Make a Wish! 🎂</h2>
+
+            <p class="section-description">
+                Close your eyes, make a beautiful wish
+                and blow out your candles!
+            </p>
+
+            <div class="cake-container">
+
+                <div class="cake">
+
+                    <div class="candle-container">
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+
+                </div>
+
+            </div>
+
+            <button class="main-button" id="blowCandlesButton">
+                BLOW OUT THE CANDLES 🕯️
+            </button>
+
+            <p class="cake-message" id="cakeMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 3. GIFT CHALLENGE -->
+    <!-- ================================= -->
+
+    <section class="screen challenge-screen" id="challengeScreen" hidden>
+
+        <div class="section-content">
+
+            <div class="challenge-icon">🎁</div>
+
+            <h2>Wait a Minute!</h2>
+
+            <p class="challenge-message">
+
+                There is a surprise for you,
+                but you won't get it easily!
+
+                <br><br>
+
+                Win the game and take it! 😌
+
+            </p>
+
+            <button class="main-button" id="startGameButton">
+                ACCEPT THE CHALLENGE 💗
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 4. HEART MATCHING GAME -->
+    <!-- ================================= -->
+
+    <section class="screen game-screen" id="gameScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">A little challenge for you</p>
+
+            <h2>Match the Hearts! 💗</h2>
+
+            <p class="section-description">
+                Find all the matching pairs
+                to unlock your surprise.
+            </p>
+
+            <div class="game-stats">
+
+                <div class="stat-box">
+                    <span>Moves</span>
+                    <strong id="moveCount">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>Matches</span>
+                    <strong id="matchCount">0 / 6</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>Time</span>
+                    <strong id="gameTimer">00:00</strong>
+                </div>
+
+            </div>
+
+            <div class="game-board" id="gameBoard">
+
+                <!-- Game cards will be generated using JavaScript -->
+
+            </div>
+
+            <p id="gameMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 5. BIRTHDAY WISH INTRODUCTION -->
+    <!-- ================================= -->
+
+    <section class="screen wish-intro-screen" id="wishIntroScreen" hidden>
+
+        <div class="section-content">
+
+            <div class="wish-icon">💌</div>
+
+            <h2>Hold On!</h2>
+
+            <p class="wish-message">
+
+                I know you want the gift,
+                but birthday without a wish
+                is not good! 🥹
+
+            </p>
+
+            <button class="main-button" id="openLetterButton">
+                THERE'S SOMETHING FOR YOU 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 6. BIRTHDAY LETTER -->
+    <!-- ================================= -->
+
+    <section class="screen letter-screen" id="letterScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">A little letter from me</p>
+
+            <h2>Something From The Heart 💗</h2>
+
+            <div class="envelope-container" id="birthdayEnvelope">
+
+                <div class="envelope">
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-body">
+                        <span>For You ♡</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="letter-instruction">
+                There's a little universe waiting inside...
+            </p>
+
+            <div class="letter-content" id="letterContent" hidden>
+
+                <h3>Dear Birthday Girl,</h3>
+
+                <p id="birthdayLetterText">
+
+                    YOUR PERSONAL BIRTHDAY LETTER WILL GO HERE.
+
+                </p>
+
+                <p class="letter-signature">
+                    With lots of love, ♡
+                </p>
+
+            </div>
+
+            <button class="main-button" id="continueToGalaxyButton" hidden>
+                EXPLORE YOUR UNIVERSE ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 7. GALAXY OF WISHES -->
+    <!-- ================================= -->
+
+    <section class="screen galaxy-screen" id="galaxyScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">A universe of little wishes</p>
+
+            <h2>Your Little Galaxy 🌌</h2>
+
+            <p class="section-description">
+
+                Every star holds a little wish,
+                a thought or something special for you.
+
+                Tap the stars and discover them!
+
+            </p>
+
+            <div class="galaxy-container" id="galaxyContainer">
+
+                <!-- Stars will be generated using JavaScript -->
+
+            </div>
+
+            <div class="star-message" id="starMessage" hidden>
+
+                <p id="starMessageText"></p>
+
+            </div>
+
+            <p class="stars-counter" id="starsCounter">
+                Wishes discovered: 0
+            </p>
+
+            <button class="main-button" id="finishGalaxyButton" hidden>
+                I'M READY FOR MY GIFT 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 8. GIFT ANNOUNCEMENT -->
+    <!-- ================================= -->
+
+    <section class="screen gift-intro-screen" id="giftIntroScreen" hidden>
+
+        <div class="section-content">
+
+            <div class="gift-intro-icon">🎀</div>
+
+            <h2>Okay, Okay!</h2>
+
+            <p class="gift-intro-message">
+
+                Here's your gift finally! 🎁
+
+            </p>
+
+            <button class="main-button" id="revealGiftButton">
+                SHOW ME MY GIFT 💗
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 9. ANIMATED GIFT BOX -->
+    <!-- ================================= -->
+
+    <section class="screen gift-screen" id="giftScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">A little surprise for someone special</p>
+
+            <h2>Your Gift Is Here! 🎁</h2>
+
+            <p class="section-description" id="giftInstruction">
+                Go ahead, open it!
+            </p>
+
+            <div class="gift-box-container" id="giftBox">
+
+                <div class="gift-box">
+
+                    <div class="gift-lid"></div>
+
+                    <div class="gift-ribbon"></div>
+
+                    <div class="gift-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="gift-message" id="giftMessage" hidden>
+
+                <p>
+
+                    Well, I don't have anything special
+                    for you, but since you are special
+                    yourself, I believe this is
+                    well suited. ❤️
+
+                </p>
+
+            </div>
+
+            <button class="main-button" id="openPhotosButton" hidden>
+                UNWRAP YOUR MEMORIES 📸
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 10. CINEMATIC PHOTO SLIDESHOW -->
+    <!-- ================================= -->
+
+    <section class="screen slideshow-screen" id="slideshowScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">A collection of little moments</p>
+
+            <h2>Beautiful Memories 📸</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slideshow-photo" id="slideshowPhoto">
+
+                    <img
+                        src=""
+                        alt="A beautiful memory"
+                        id="currentPhoto"
+                    >
+
+                </div>
+
+                <p class="photo-caption" id="photoCaption">
+                    A special memory...
+                </p>
+
+            </div>
+
+            <div class="slideshow-controls">
+
+                <button id="previousPhotoButton">
+                    ❮
+                </button>
+
+                <span id="photoCounter">1 / 1</span>
+
+                <button id="nextPhotoButton">
+                    ❯
+                </button>
+
+            </div>
+
+            <button class="main-button" id="viewScrapbookButton">
+                SEE YOUR SCRAPBOOK ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 11. MAGICAL SCRAPBOOK -->
+    <!-- ================================= -->
+
+    <section class="screen scrapbook-screen" id="scrapbookScreen" hidden>
+
+        <div class="section-content">
+
+            <p class="section-tag">Little moments, forever memories</p>
+
+            <h2>Your Memory Scrapbook 💗</h2>
+
+            <div class="scrapbook-container" id="scrapbookContainer">
+
+                <!-- Photographs will be arranged here using JavaScript -->
+
+            </div>
+
+            <button class="main-button" id="finalLetterButton">
+                ONE LAST THING... 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 12. FINAL LETTER -->
+    <!-- ================================= -->
+
+    <section class="screen final-letter-screen" id="finalLetterScreen" hidden>
+
+        <div class="section-content">
+
+            <div class="final-envelope" id="finalEnvelope">
+                💌
+            </div>
+
+            <h2>One Last Thing...</h2>
+
+            <button class="main-button" id="openFinalLetterButton">
+                OPEN YOUR LAST SURPRISE ♡
+            </button>
+
+           <div class="final-message" id="finalMessage" hidden>
+
+    <h3>Happy Birthday! ❤️</h3>
+
+    <p id="finalPersonalMessage"></p>
+
+    <!-- Final Question -->
+    <div class="final-question-container" id="finalQuestionContainer" hidden>
+
+        <h3 class="final-question">Did you like it? 🥺💗</h3>
+
+        <div class="final-choice-buttons">
+
+    <button class="main-button" id="finalYesButton">
+        YES! ❤️
+    </button>
+
+    <div class="final-no-wrapper" id="finalNoWrapper">
+    <button class="final-no-button" id="finalNoButton">
+        NO 🙄
+    </button>
+
+    <div class="final-no-cloud" id="finalNoCloud">
+        don't lie i can see the smile 😂
+    </div>
+</div>
+
+</div>
+
+    </div>
+
+</div>  
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 13. END SCREEN -->
+    <!-- ================================= -->
+
+    <section class="screen ending-screen" id="endingScreen" hidden>
+
+        <div class="section-content">
+
+            <div class="ending-decoration">
+                🦋 ✨ 💗
+            </div>
+
+            <h1>Happy Birthday!</h1>
+
+            <p>
+
+                I hope this little universe
+                made your day a little more special.
+
+            </p>
+
+            <h2>Made with ♡ just for you.</h2>
+
+            <button class="main-button" id="replayButton">
+                RELIVE THE MAGIC ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT FILES -->
+    <!-- ================================= -->
+
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/welcome.js"></script>
+    <script src="js/cake.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/letter.js"></script>
+    <script src="js/galaxy.js"></script>
+    <script src="js/gift.js"></script>
+    <script src="js/gallery.js"></script>
+
+</body>
+
+</html> 

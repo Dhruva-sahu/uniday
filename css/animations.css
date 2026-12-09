@@ -1,0 +1,364 @@
+/* =========================================
+   THE UNIVERSE IS ABOUT YOU
+   Magical Animations
+========================================= */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Screen entrance animation */
+@keyframes screenFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.screen.active {
+    animation: screenFadeIn 0.8s ease forwards;
+}
+
+/* Gentle floating animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.float {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating hearts */
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    85% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-120vh) rotate(25deg);
+        opacity: 0;
+    }
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -50px;
+    pointer-events: none;
+    animation: heartFloat 9s linear infinite;
+}
+
+/* Twinkling stars */
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+.twinkle {
+    animation: twinkle 2s ease-in-out infinite;
+}
+
+/* Glowing effect */
+@keyframes softGlow {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(255, 182, 193, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(255, 182, 193, 0.8);
+    }
+}
+
+.glow {
+    animation: softGlow 3s ease-in-out infinite;
+}
+
+/* Gentle pulse */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.pulse {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* Butterfly floating */
+@keyframes butterflyFloat {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-8deg);
+    }
+
+    25% {
+        transform: translate(15px, -20px) rotate(8deg);
+    }
+
+    50% {
+        transform: translate(0, -35px) rotate(-5deg);
+    }
+
+    75% {
+        transform: translate(-15px, -15px) rotate(8deg);
+    }
+}
+
+.butterfly {
+    animation: butterflyFloat 6s ease-in-out infinite;
+}
+
+/* Sparkle animation */
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0;
+        transform: scale(0.3) rotate(0deg);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1) rotate(180deg);
+    }
+}
+
+.sparkle {
+    animation: sparkle 2.5s ease-in-out infinite;
+}
+
+/* Envelope opening */
+@keyframes envelopeOpen {
+    0% {
+        transform: rotateX(0deg);
+    }
+
+    100% {
+        transform: rotateX(180deg);
+    }
+}
+
+.envelope-opening {
+    transform-origin: top center;
+    animation: envelopeOpen 1s ease forwards;
+}
+
+/* Gift box shake */
+@keyframes giftShake {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    20% {
+        transform: rotate(-5deg);
+    }
+
+    40% {
+        transform: rotate(5deg);
+    }
+
+    60% {
+        transform: rotate(-4deg);
+    }
+
+    80% {
+        transform: rotate(4deg);
+    }
+}
+
+.gift-shake {
+    animation: giftShake 0.6s ease-in-out;
+}
+
+/* Photo zoom */
+@keyframes photoZoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+}
+
+.photo-zoom {
+    animation: photoZoom 6s ease-in-out infinite alternate;
+}
+
+/* Confetti falling */
+@keyframes confettiFall {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+.confetti {
+    position: absolute;
+    top: -20px;
+    animation: confettiFall 4s linear forwards;
+    pointer-events: none;
+}
+
+/* Button hover animation */
+.main-button {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.main-button:hover {
+    transform: translateY(-4px) scale(1.03);
+}
+
+/* Fade animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.fade-out {
+    animation: fadeOut 0.5s ease forwards;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =========================================
+   MAGICAL BACKGROUND EFFECTS
+========================================= */
+
+#backgroundEffects {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.floating-decoration {
+    position: absolute;
+    bottom: -50px;
+    opacity: 0.55;
+    animation: floatUp linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.6;
+    }
+
+    85% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+/* Background stars */
+
+.background-star {
+    position: absolute;
+    color: #e9c8ff;
+    font-size: 14px;
+    opacity: 0.5;
+    animation: twinkle 3s ease-in-out infinite;
+}
+
+/* Click sparkles */
+
+.click-sparkle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    font-size: 18px;
+    animation: clickSparkleAnimation 1s ease-out forwards;
+}
+
+@keyframes clickSparkleAnimation {
+
+    0% {
+        opacity: 1;
+        transform: scale(0.5);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-30px) scale(1.8);
+    }
+
+}

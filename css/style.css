@@ -1,0 +1,797 @@
+/* =========================================
+   THE UNIVERSE IS ABOUT YOU
+   Main Global Styles
+========================================= */
+
+/* Google Font Families:
+   Dancing Script
+   Playfair Display
+   Poppins
+*/
+
+
+/* =========================================
+   1. ROOT VARIABLES
+========================================= */
+
+:root {
+    --baby-pink: #ffe4ed;
+    --soft-pink: #ffc5d8;
+    --rose-pink: #f48fb1;
+    --dark-pink: #e879a0;
+
+    --lavender: #e9ddff;
+    --soft-purple: #cbb7f6;
+    --deep-purple: #8e78bd;
+
+    --cream: #fff8ed;
+    --gold: #f4d58d;
+
+    --text-dark: #59465d;
+    --text-light: #8a718e;
+
+    --white: #ffffff;
+
+    --main-font: 'Poppins', sans-serif;
+    --heading-font: 'Playfair Display', serif;
+    --script-font: 'Dancing Script', cursive;
+
+    --main-shadow: 0 10px 35px rgba(190, 119, 157, 0.16);
+}
+
+
+/* =========================================
+   2. GLOBAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+
+    font-family: var(--main-font);
+
+    color: var(--text-dark);
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #f4edff,
+            #fff8ed
+        );
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   3. BACKGROUND EFFECTS CONTAINER
+========================================= */
+
+.background-effects {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 0;
+}
+
+
+/* =========================================
+   4. SCREEN SYSTEM
+========================================= */
+
+.screen {
+    position: relative;
+
+    min-height: 100vh;
+    width: 100%;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 20px;
+
+    overflow: hidden;
+
+    z-index: 1;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.screen[hidden] {
+    display: none !important;
+}
+
+.section-content {
+    width: 100%;
+    max-width: 950px;
+
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   5. HEADINGS
+========================================= */
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+
+    font-weight: 600;
+
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(2.8rem, 7vw, 5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+
+/* =========================================
+   6. PARAGRAPHS
+========================================= */
+
+p {
+    line-height: 1.8;
+
+    font-size: 1rem;
+}
+
+.section-tag {
+    font-family: var(--script-font);
+
+    font-size: 1.6rem;
+
+    color: var(--dark-pink);
+
+    margin-bottom: 12px;
+}
+
+.section-description {
+    max-width: 600px;
+
+    color: var(--text-light);
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   7. MAIN BUTTONS
+========================================= */
+
+.main-button {
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 50px;
+    
+    background:
+    linear-gradient(
+        135deg,
+        var(--rose-pink),
+        #dba5ed
+    );
+
+color: white;
+
+font-family: var(--main-font);
+
+font-size: 0.9rem;
+
+font-weight: 600;
+
+letter-spacing: 1px;
+
+cursor: pointer;
+
+box-shadow:
+    0 8px 25px rgba(232, 121, 160, 0.28);
+
+transition: all 0.3s ease;
+
+margin-top: 25px;
+
+}
+
+.main-button:hover {
+transform: translateY(-5px) scale(1.04);
+
+box-shadow:
+    0 14px 30px rgba(232, 121, 160, 0.4);
+
+}
+
+.main-button:active {
+transform: scale(0.96);
+}
+
+button:focus-visible {
+outline: 3px solid var(--deep-purple);
+outline-offset: 4px;
+}
+
+/* =========================================
+8. WELCOME SCREEN
+========================================= */
+
+.welcome-screen {
+background:
+radial-gradient(
+circle at 20% 20%,
+#ffe1ec,
+transparent 45%
+),
+radial-gradient(
+circle at 80% 80%,
+#e5d8ff,
+transparent 45%
+),
+linear-gradient(
+135deg,
+#fff5f8,
+#f5edff
+);
+}
+
+.welcome-content {
+max-width: 750px;
+
+text-align: center;
+
+animation: fadeIn 1.5s ease;
+
+}
+
+.welcome-decoration {
+font-size: 2.5rem;
+
+margin-bottom: 25px;
+
+letter-spacing: 15px;
+
+}
+
+.welcome-subtitle {
+font-family: var(--script-font);
+
+font-size: 1.8rem;
+
+color: var(--dark-pink);
+
+margin-bottom: 15px;
+
+}
+
+.special-name {
+display: block;
+
+font-family: var(--script-font);
+
+color: var(--dark-pink);
+
+font-size: 1.2em;
+
+margin-top: 8px;
+
+}
+
+.welcome-message {
+max-width: 550px;
+
+margin: 25px auto;
+
+color: var(--text-light);
+
+white-space: pre-line;
+
+line-height: 2;
+
+}
+
+.welcome-footer {
+margin-top: 55px;
+
+font-family: var(--script-font);
+
+font-size: 1.4rem;
+
+color: var(--deep-purple);
+
+}
+
+/* =========================================
+9. MUSIC CONTROL
+========================================= */
+
+.music-toggle {
+position: fixed;
+
+top: 25px;
+right: 25px;
+
+width: 48px;
+height: 48px;
+
+border-radius: 50%;
+
+border: 1px solid rgba(255, 255, 255, 0.7);
+
+background: rgba(255, 255, 255, 0.65);
+
+backdrop-filter: blur(10px);
+
+color: var(--dark-pink);
+
+font-size: 1.4rem;
+
+cursor: pointer;
+
+box-shadow: var(--main-shadow);
+
+z-index: 100;
+
+}
+
+.music-toggle:hover {
+transform: rotate(15deg) scale(1.1);
+}
+
+/* =========================================
+10. PROGRESS INDICATOR
+========================================= */
+
+.progress-container {
+position: fixed;
+
+top: 0;
+left: 0;
+
+width: 100%;
+
+padding: 12px 20px;
+
+z-index: 99;
+
+background: rgba(255, 255, 255, 0.35);
+
+backdrop-filter: blur(10px);
+
+}
+
+.progress-bar {
+height: 5px;
+
+width: 100%;
+
+background: rgba(255, 255, 255, 0.6);
+
+border-radius: 20px;
+
+overflow: hidden;
+
+}
+
+.progress-fill {
+width: 0%;
+
+height: 100%;
+
+border-radius: 20px;
+
+background:
+    linear-gradient(
+        90deg,
+        var(--rose-pink),
+        var(--soft-purple),
+        var(--gold)
+    );
+
+transition: width 0.7s ease;
+
+}
+
+#progressText {
+display: block;
+
+text-align: center;
+
+font-size: 0.7rem;
+
+color: var(--text-light);
+
+margin-top: 5px;
+
+}
+
+/* =========================================
+11. GENERIC ICONS
+========================================= */
+
+.challenge-icon,
+.wish-icon,
+.gift-intro-icon {
+font-size: 5rem;
+
+margin-bottom: 20px;
+
+filter: drop-shadow(
+    0 8px 12px rgba(232, 121, 160, 0.2)
+);
+
+}
+
+/* =========================================
+12. CHALLENGE SCREEN
+========================================= */
+
+.challenge-screen {
+background:
+linear-gradient(
+135deg,
+#fff0f5,
+#f1e7ff
+);
+}
+
+.challenge-message,
+.wish-message,
+.gift-intro-message {
+max-width: 550px;
+
+color: var(--text-light);
+
+font-size: 1.15rem;
+
+line-height: 2;
+
+}
+
+/* =========================================
+13. COMMON CARDS
+========================================= */
+
+.stat-box {
+padding: 15px 25px;
+
+background: rgba(255, 255, 255, 0.6);
+
+border: 1px solid rgba(255, 255, 255, 0.8);
+
+border-radius: 18px;
+
+box-shadow: var(--main-shadow);
+
+backdrop-filter: blur(10px);
+
+}
+
+/* =========================================
+14. HIDDEN ELEMENTS
+========================================= */
+
+[hidden] {
+display: none !important;
+}
+
+/* =========================================
+15. SELECTION
+========================================= */
+
+::selection {
+background: var(--soft-pink);
+
+color: var(--text-dark);
+
+}
+
+/* =========================================
+16. SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+width: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: #fff0f5;
+}
+
+::-webkit-scrollbar-thumb {
+background: var(--soft-purple);
+
+border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: var(--dark-pink);
+}
+
+/* =========================================
+17. RESPONSIVE GLOBAL SETTINGS
+========================================= */
+
+@media (max-width: 768px) {
+
+.screen {
+    padding: 90px 18px 50px;
+}
+
+.welcome-decoration {
+    font-size: 2rem;
+
+    letter-spacing: 8px;
+}
+
+.welcome-subtitle {
+    font-size: 1.5rem;
+}
+
+.main-button {
+    padding: 14px 25px;
+
+    font-size: 0.8rem;
+}
+
+.music-toggle {
+    width: 42px;
+    height: 42px;
+
+    top: 35px;
+    right: 15px;
+}
+
+.progress-container {
+    padding: 10px 12px;
+}
+
+}
+/* =========================================
+   GALAXY OF WISHES - EXTRA STYLING
+========================================= */
+
+#galaxyContainer {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    height: 420px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+/* Clickable stars */
+
+.galaxy-star {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: #ffe6a6;
+    font-size: 2.5rem;
+    cursor: pointer;
+    animation: twinkle 2s infinite ease-in-out;
+    transition: transform 0.3s ease, color 0.3s ease;
+    z-index: 2;
+}
+
+.galaxy-star:hover {
+    transform: scale(1.5);
+    color: white;
+    text-shadow: 0 0 20px #ffe6a6;
+}
+
+.galaxy-star.discovered {
+    color: #ffdf8a;
+    animation: softGlow 2s infinite ease-in-out;
+}
+
+/* Star popup */
+
+#starMessage {
+    z-index: 100;
+}
+
+#starMessage.show {
+    display: flex;
+}
+
+#starMessageText {
+    text-align: center;
+    padding: 20px;
+}
+
+#starMessageText h3 {
+    font-family: var(--font-heading);
+    color: var(--rose-pink);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+#starMessageText p {
+    color: var(--text-dark);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Galaxy mobile responsiveness */
+
+@media (max-width: 480px) {
+
+    #galaxyContainer {
+        height: 360px;
+    }
+
+    .galaxy-star {
+        font-size: 2rem;
+        width: 40px;
+        height: 40px;
+    }
+
+}
+
+/* =========================================
+   WELCOME SCREEN - ESCAPING NO THANKS BUTTON
+========================================= */
+
+.welcome-button-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+    min-height: 100px;
+    flex-wrap: wrap;
+}
+
+.no-thanks-button {
+    position: relative;
+    padding: 14px 28px;
+    border: 2px solid #e99abd;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #fff0f7, #f8d8eb);
+    color: #c65b91;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: left 0.25s ease, top 0.25s ease, transform 0.25s ease;
+    z-index: 20;
+    white-space: nowrap;
+}
+
+.no-thanks-button:hover {
+    transform: scale(1.05);
+}
+
+
+/* Cute cloud message */
+
+.no-thanks-cloud {
+    position: absolute;
+    display: none;
+    top: -65px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    color: #c65b91;
+    padding: 16px 25px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px rgba(190, 120, 160, 0.2);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    white-space: nowrap;
+    z-index: 30;
+    animation: cloudPop 0.35s ease;
+}
+
+.no-thanks-cloud::before,
+.no-thanks-cloud::after {
+    content: "";
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+}
+
+.no-thanks-cloud::before {
+    width: 24px;
+    height: 24px;
+    bottom: -8px;
+    left: 25px;
+}
+
+.no-thanks-cloud::after {
+    width: 16px;
+    height: 16px;
+    bottom: -13px;
+    left: 48px;
+}
+
+.no-thanks-cloud.show {
+    display: block;
+}
+
+@keyframes cloudPop {
+    from {
+        opacity: 0;
+        scale: 0.7;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-button-container {
+        gap: 12px;
+    }
+
+    .no-thanks-button {
+        padding: 12px 22px;
+        font-size: 0.85rem;
+    }
+
+    .no-thanks-cloud {
+        font-size: 0.8rem;
+    }
+}
