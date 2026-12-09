@@ -22,9 +22,8 @@ html {
 }
 
 .screen.active {
-    animation: none;
+    animation: screenFadeIn 0.8s ease forwards;
 }
-
 /* Gentle floating animation */
 @keyframes float {
     0%, 100% {
