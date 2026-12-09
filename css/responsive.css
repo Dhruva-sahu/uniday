@@ -532,11 +532,13 @@ img {
 
     .welcome-screen {
         min-height: 100vh;
+        min-height: 100svh;
         height: auto;
-        overflow-y: auto;
         overflow-x: hidden;
+        overflow-y: auto;
 
         align-items: flex-start;
+        justify-content: center;
 
         padding: 100px 18px 50px;
     }
@@ -544,7 +546,38 @@ img {
     .welcome-content {
         width: 100%;
         max-width: 750px;
-        margin: auto;
+        min-width: 0;
+        margin: 0 auto;
+        padding: 0;
+
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .welcome-decoration {
+        width: 100%;
+        letter-spacing: 6px;
+        text-align: center;
+    }
+
+    .welcome-content h1 {
+        width: 100%;
+        overflow-wrap: break-word;
+        text-align: center;
+    }
+
+    .welcome-message {
+        width: 100%;
+        max-width: 550px;
+        margin-left: auto;
+        margin-right: auto;
+        overflow-wrap: break-word;
+        text-align: center;
+    }
+
+    .welcome-button-container {
+        width: 100%;
+        justify-content: center;
     }
 
 }
