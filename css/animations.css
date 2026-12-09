@@ -22,7 +22,7 @@ html {
 }
 
 .screen.active {
-    animation: screenFadeIn 0.8s ease forwards;
+    animation: none;
 }
 
 /* Gentle floating animation */
